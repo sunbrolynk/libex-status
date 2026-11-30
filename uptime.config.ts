@@ -89,7 +89,14 @@ const workerConfig: WorkerConfig = {
   },
 }
 
-const maintenances: MaintenanceConfig[] = []
+const maintenances: MaintenanceConfig[] = [
+  {
+    title: 'Service disruption',
+    body: 'Libex is down for all services. I am working on it and will update this when it is back.',
+    start: '2026-11-30T00:00:00-07:00',
+    color: 'red',
+  },
+]
 
 // Don't edit this line
 export { maintenances, pageConfig, workerConfig }

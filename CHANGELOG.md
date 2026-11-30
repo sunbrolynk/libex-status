@@ -50,6 +50,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   instead of falling between them. One failed Search check shows and sends nothing.
 - `/api/data` reports a monitor's latency as `null` while its last incident is open, instead of the
   failed check's timeout, and counts `up` and `down` on the same rule as each monitor.
+- A notice on the page for the outage affecting all services on 2026-11-30.
 
 ### Removed
 
