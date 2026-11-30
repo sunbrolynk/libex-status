@@ -89,7 +89,14 @@ const workerConfig: WorkerConfig = {
   },
 }
 
-const maintenances: MaintenanceConfig[] = []
+const maintenances: MaintenanceConfig[] = [
+  {
+    title: 'Service disruption',
+    body: 'We are aware of an outage affecting all services. Please bear with us as we work to address the issue and get back online.',
+    start: '2026-11-30T00:00:00-07:00',
+    color: 'red',
+  },
+]
 
 // Don't edit this line
 export { maintenances, pageConfig, workerConfig }
