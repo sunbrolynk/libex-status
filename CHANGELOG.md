@@ -54,6 +54,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+- The 2026-11-30 outage notice, now that Libex is back.
 - The Chinese README and the issue translation workflow.
 - The page translations. The page is in English to match Libex, which has no other languages.
 - Mantine, Chart.js, moment, i18next and the Tabler icons. The page draws its own icons and
