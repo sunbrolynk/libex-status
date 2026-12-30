@@ -24,6 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - A Slow status for a monitor whose last two readings are both over 3000 ms, or its own `slowMs`
   (6000 ms for Search, which answers in about 1.5 to 2 s), with "Some services are slow" as the
   overall state when none is down. One slow answer colours nothing.
+- A Docs monitor for docs.libexdb.com, which is on GitHub Pages and can go down apart from the API.
 
 ### Changed
 
