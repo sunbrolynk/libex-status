@@ -33,6 +33,7 @@ checks the targets every minute and a Cloudflare Pages site shows the history.
 | API health | `health` | https://libexdb.com/health | it answers 200 with `"status":"ok"` |
 | Search | `libex-search` | https://libexdb.com/search?region=us&title=the%20hobbit&limit=1 | it answers 200 within 20 seconds |
 | Database stats | `db_stats` | https://libexdb.com/db/stats | it answers 200 |
+| Docs | `docs` | https://docs.libexdb.com/ | it answers 200 |
 
 Search is checked every 5 minutes, not every minute, because each check is a live Audible search.
 Its `intervalMinutes: 5` makes the worker skip it on the other minutes, and between checks it keeps

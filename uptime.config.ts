@@ -55,6 +55,16 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       timeout: 15000,
     },
+    {
+      // On GitHub Pages, so a failure here means Pages or DNS, not the API
+      id: 'docs',
+      name: 'Docs',
+      method: 'GET',
+      target: 'https://docs.libexdb.com/',
+      statusPageLink: 'https://docs.libexdb.com/',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
   ],
   notification: {
     // Discord and Gotify webhooks from the DISCORD_WEBHOOK_URL, GOTIFY_URL and GOTIFY_TOKEN repo
